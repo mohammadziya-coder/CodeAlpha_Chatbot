@@ -1,0 +1,6 @@
+Flask==3.0.3
+Flask-Cors==4.0.1
+pymongo
+nltk
+numpy
+python-dotenv==1.0.1
